@@ -1,0 +1,215 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<meta http-equiv="Expires" CONTENT="-1">
+<meta http-equiv="Cache-Control" CONTENT="no-cache">
+<meta http-equiv="Pragma" CONTENT="no-cache">
+<title>Dexcii</title>
+<link href="css/style.css" rel="stylesheet" type="text/css" />
+<link href="css/menu.css" rel="stylesheet" type="text/css" />
+<link href="css/swiper-bundle.min.css" rel="stylesheet" type="text/css" />
+<script src="js/flexible.js" type="text/javascript"></script>
+<script src="js/boot_animation.js" type="text/javascript"></script>
+<script>
+  if (window.innerWidth >= 768) {
+    // 加载你的JS文件
+    document.write('<script src="js/mouse.js"><\/script>');
+  }
+</script>
+<style type="text/tailwindcss">
+	@layer utilities {
+	/* 加载屏动画相关工具类 */
+	.load-screen { @apply fixed inset-0 z-50 flex items-center justify-center bg-white transition-all duration-[2s] ease-in-out;}
+	.load-screen.fade-out { @apply opacity-0 pointer-events-none;}
+	.bg-cover-center { @apply bg-cover bg-center;}
+	/* 主内容入场动画 */
+	.content-fade-in { @apply opacity-0 transition-opacity duration-[1.5s] ease-in-out;}
+	.content-visible { @apply opacity-100;}
+	}
+</style>
+</head>
+<body class="custom-cursor bg-white">
+<div class="cursor-dot bg-white w-[15px] h-[15px]" id="custom-cursor"></div>
+<div id="loadScreen" class="load-screen">
+    <div class="absolute inset-0 bg-cover-center" 
+         style="background-image: url('images/dexcii_bootanimation.png'); filter: brightness(1);">
+    </div>
+</div>
+<div class="Dexcii_head">
+	<div class="logo"><a href="index.html"><img src="images/dexcii_logo_black.png"></a></div>
+	<div class="menu">
+		<!-- 菜单按钮 -->
+		<button class="menu-toggle" id="menuToggle">
+		  <div class="fa-bars inpage"><i></i></div>
+		  <div class="fa-times">CLOSE<i></i></div>
+		</button>
+		<!-- 遮罩层-->
+		<div class="menu-backdrop" id="menuBackdrop"></div>
+		<div class="side-menu" id="sideMenu">
+		  <div class="side-menu-content">
+		    <nav class="menu-nav">
+		      <ul>
+		        <li class="menu-item">
+		          <a class="menu-button-primary" id="menuBtn1">
+		            <div class="menu-text-container text-element" data-animation="text">
+		              <span>PRODUCT</span>
+		            </div>
+					<i class="fa fa-chevron-down menu-chevron text-element" data-animation="text"></i>
+		          </a>
+		          <ul class="submenu" id="submenu1">
+		            <li class="menu-item">
+		              <a href="lights.html" class="menu-link-secondary text-element" data-animation="text">Lights</a>
+		            </li>
+		            <li class="menu-item">
+		              <a href="Seating.html" class="menu-link-secondary text-element" data-animation="text">Seating</a>
+		            </li>
+		            <li class="menu-item">
+		              <a href="objects.html" class="menu-link-secondary text-element" data-animation="text">Objects</a>
+		            </li>
+		            <li class="menu-item">
+		              <a href="product.html" class="menu-link-secondary text-element" data-animation="text">All Product</a>
+		            </li>
+		          </ul>
+		        </li>
+				<li class="menu-item">
+				  <a href="project.html" class="menu-link-primary text-element" data-animation="text">
+				    <div class="menu-text-container">
+				      <span>PROJECT</span>
+				    </div>
+				    <div class="menu-chevron-placeholder"></div> 
+				  </a>
+				</li>
+				<li class="menu-item">
+				  <a href="event.html" class="menu-link-primary text-element" data-animation="text">
+				    <div class="menu-text-container">
+				      <span>EVENTS & NEWS</span>
+				    </div>
+				    <div class="menu-chevron-placeholder"></div> 
+				  </a>
+				</li>
+				<li class="menu-item">
+				  <a href="about.html" class="menu-link-primary text-element" data-animation="text">
+				    <div class="menu-text-container">
+				      <span>ABOUT</span>
+				    </div>
+				    <div class="menu-chevron-placeholder"></div> 
+				  </a>
+				</li>
+				<li class="menu-item">
+				  <a href="contact.html" class="menu-link-primary text-element" data-animation="text">
+				    <div class="menu-text-container">
+				      <span>CONTACT</span>
+				    </div>
+				    <div class="menu-chevron-placeholder"></div> 
+				  </a>
+				</li>
+		      </ul>
+		    </nav>
+		  </div>
+		</div>
+		<script src="js/Dexcii_menu.js"></script>
+	</div>
+</div>
+<div class="Dexcii_pageadd">
+	<h3>EVENTS & NEWS<span>2025</span></h3>
+</div>
+<div class="Dexcii_news">
+	<div class="swiper eventpicSwiper">
+	  <div class="swiper-wrapper">
+	    <div class="swiper-slide"><a href="Eventdetails_Ids.html"><img src="images/dexcii_event_ids.png"></a></div>
+	    <div class="swiper-slide"><a href="Eventdetails_Week.html"><img src="images/dexcii_event_maison.png"></a></div>
+	    <div class="swiper-slide"><a href="Eventdetails_Waic.html"><img src="images/dexcii_event_waic.png"></a></div>
+	    <div class="swiper-slide"><a href="Eventdetails_Tct.html"><img src="images/dexcii_event_tct.png"></a></div>
+	    <div class="swiper-slide"><a href="Eventdetails_Red.html"><img src="images/dexcii_event_red.png"></a></div>
+	  </div>
+	</div>
+	<div class="swiper eventinfoSwiper">
+	  <div class="swiper-wrapper">
+	    <div class="swiper-slide">
+	    	<div class="info">
+	    		<p class="p1">IDS VANCOUVER</p>
+	    		<p class="p2">September 26-29, Canada</p>
+	    		<p class="p3">Her V2 debuted at the <b>Vancouver Convention Centre</b>. Exhibited at British Columbia's largest annual furniture fair. This marked the first step in presenting DECXII on an international platform.</p>
+	    	</div>
+	    </div>
+	    <div class="swiper-slide">
+	    	<div class="info">
+	    		<p class="p1">Maison Shanghai Design Week</p>
+	    		<p class="p2">September 9-12, China</p>
+	    		<p class="p3">MAISON Shanghai Design Week is an annual design event in Shanghai that combines exhibitions with jury-led evaluations. The awarding evening celebrated under the attention of media and industry professionals.</p>
+	    	</div>
+	    </div>
+	    <div class="swiper-slide">
+	    	<div class="info">
+	    		<p class="p1">WAIC 2025</p>
+	    		<p class="p2">July 26-29, China</p>
+	    		<p class="p3">A collaborative exhibition with Zhonghong Intelligent Technology Co., Ltd., themed “Future Generator.” WAIC (World Artificial Intelligence Conference) is the largest world-class AI event in China.</p>
+	    	</div>
+	    </div>
+	    <div class="swiper-slide">
+	    	<div class="info">
+	    		<p class="p1">TCT ASIA</p>
+	    		<p class="p2">March 21-23, China</p>
+	    		<p class="p3">TCT ASIA is the most authoritative 3D-printing exhibition in Asia. At the event, HER and ALULA were showcased in the exhibition as exemplary applications of additive manufacturing.</p>
+	    	</div>
+	    </div>
+	    <div class="swiper-slide">
+	    	<div class="info">
+	    		<p class="p1">Red Dot Museum</p>
+	    		<p class="p2">October 15, Singapore</p>
+	    		<p class="p3">The product HER was honored with a Red Dot Design Award, and will be permanently included in the Red Dot Design Museum Singapore in 2026. The award ceremony, held on October 15th at the Capitol Theatre, was an unforgettable celebration of design and emotion.</p>
+	    	</div>
+	    </div>
+	  </div>
+	  <div class="swiper-button-next"></div>
+	  <div class="swiper-button-prev"></div>
+	  
+	</div>
+	<!-- Swiper JS -->
+	<script src="js/swiper-bundle.min.js"></script>
+	
+	<!-- Initialize Swiper -->
+	<script>
+	  var eventpicSwiper = new Swiper(".eventpicSwiper", {
+        effect: 'cards',
+        cardsEffect: {
+		  slideShadows: false,
+		  //transformEl:'.text',
+		},
+        loop: true,
+	  });
+	  var eventinfoSwiper = new Swiper(".eventinfoSwiper", {
+        slidesPerView: 1,
+		navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        loop: true,
+		controller: {
+		  control: eventpicSwiper,
+		},
+	  });
+	  eventpicSwiper.controller.control = eventinfoSwiper;//eventpicSwiper控制eventinfoSwiper，需要在eventinfoSwiper初始化后
+	  eventinfoSwiper.controller.control = eventpicSwiper;//eventinfoSwiper控制eventpicSwiper，需要在eventpicSwiper初始化后
+	</script>
+</div>
+	<script>
+
+	  
+	  window.addEventListener('load', function() {
+	    setTimeout(function() {
+	      const loadScreen = document.getElementById('loadScreen');
+	      loadScreen.classList.add('fade-out');
+	    }, 10);
+	  });
+	  
+	  
+	</script>
+	
+</body>
+</html>
